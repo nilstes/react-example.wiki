@@ -1,3 +1,3 @@
 Welcome to the react-example wiki!
 
-[[Link Text|Page2]]
+[[next page|page 2]]
